@@ -1,4 +1,4 @@
-# 第三章 手写 Transformer：从零开始构建一个 Decoder-only 语言模型
+#  手写 Transformer：从零开始构建一个 Decoder-only 语言模型
 
 代码地址：https://github.com/Long-LLM/Transformer-model
 
