@@ -1,0 +1,12 @@
+# 核心深度学习框架
+torch
+
+# OpenAI Tokenizer (GPT-4 / GPT-3.5 同款分词器)
+tiktoken
+
+# Hugging Face 数据集工具
+# 用于 load_from_disk 加载本地数据集
+datasets
+
+# 绘图库（训练 loss 曲线）
+matplotlib
